@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://egorbasist-hub.github.io/salvajes-kosturas/sitemap.xml

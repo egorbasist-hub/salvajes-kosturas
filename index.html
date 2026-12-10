@@ -1,0 +1,1499 @@
+<!doctype html>
+<html lang="es" class="js"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salvajes Kosturas — Ropa punk y alternativa cosida a mano</title>
+<meta name="description" content="Ropa punk y alternativa hecha a mano. Piezas únicas, pistoleras y encargos a medida.">
+<meta name="theme-color" content="#0A0A0A">
+<meta property="og:title" content="Salvajes Kosturas — Ropa punk y alternativa cosida a mano">
+<meta property="og:description" content="Ropa punk y alternativa hecha a mano. Piezas únicas, pistoleras y encargos a medida.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://egorbasist-hub.github.io/salvajes-kosturas/">
+<meta property="og:site_name" content="Salvajes Kosturas">
+<meta property="og:image" content="https://egorbasist-hub.github.io/salvajes-kosturas/assets/images/vestido-pistolera.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://egorbasist-hub.github.io/salvajes-kosturas/">
+<link rel="icon" type="image/png" href="assets/images/favicon.png">
+<link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add("js");</script>
+<style>
+  :root{
+    --paper:#E9E3D6;
+    --paper-2:#DED6C7;
+    --paper-3:#F3EEE4;
+    --ink:#0A0A0A;
+    --red:#D7261E;
+    --red-deep:#A61913;
+    --acid:#D8FF3E;
+    --muted:#625C52;
+    --line:rgba(10,10,10,.18);
+    --line-strong:rgba(10,10,10,.6);
+    --cream:#F3EEE4;
+    --display:'Anton', Impact, 'Arial Narrow', sans-serif;
+    --body:'Space Grotesk', system-ui, -apple-system, sans-serif;
+    --mono:'IBM Plex Mono', 'Courier New', monospace;
+    --header-h:76px;
+    --wrap:min(1260px, calc(100% - 48px));
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--paper);color:var(--ink);
+    font-family:var(--body);font-size:16px;line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  body::before{
+    content:"";position:fixed;inset:0;z-index:9999;pointer-events:none;opacity:.035;
+    background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    mix-blend-mode:multiply;
+  }
+  ::selection{background:var(--red);color:var(--paper)}
+  a{color:inherit}
+  img{max-width:100%;display:block}
+  button{font:inherit}
+  .wrap{width:var(--wrap);margin:0 auto}
+  .skip{
+    position:absolute;left:-9999px;top:12px;z-index:200;background:var(--acid);color:var(--ink);
+    padding:12px 16px;border:2px solid var(--ink);font-family:var(--mono);font-size:.7rem;
+  }
+  .skip:focus{left:12px}
+  :focus-visible{outline:3px solid var(--red);outline-offset:3px}
+  section[id],main[id]{scroll-margin-top:calc(var(--header-h) + 20px)}
+  .js [data-reveal]{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s cubic-bezier(.22,1,.36,1)}
+  .js [data-reveal].is-visible{opacity:1;transform:none}
+
+  /* Header */
+  .site-header{
+    position:sticky;top:0;z-index:80;background:rgba(233,227,214,.96);
+    border-bottom:1px solid var(--line);
+  }
+  .site-header.is-scrolled{border-bottom-color:var(--line-strong)}
+  .header-inner{min-height:var(--header-h);display:flex;align-items:center;justify-content:space-between;gap:24px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;flex-shrink:0}
+  .brand-stamp{
+    width:42px;height:42px;display:grid;place-items:center;flex:0 0 42px;
+    background:var(--red);color:var(--paper);border:2px solid var(--ink);
+    font-family:var(--display);font-size:1.05rem;letter-spacing:.02em;transform:rotate(-4deg);overflow:hidden;
+  }
+  .brand-stamp--emblem{padding:0;background:var(--ink)}
+  .brand-stamp--emblem img{width:100%;height:100%;display:block;object-fit:cover}
+  .footer-brand .brand-stamp--emblem,.mobile-menu-head .brand-stamp--emblem{background:var(--ink)}
+  .wordmark{display:flex;flex-direction:column;line-height:.86;font-family:var(--display);font-size:1.2rem;letter-spacing:.025em;text-transform:uppercase}
+  .wordmark em{font-style:normal;color:var(--red)}
+  .wordmark small{font-family:var(--mono);font-size:.46rem;line-height:1.4;letter-spacing:.13em;color:var(--muted);margin-top:5px;font-weight:400}
+  .nav{display:flex;align-items:center;gap:25px}
+  .nav a{
+    position:relative;text-decoration:none;font-family:var(--mono);font-size:.59rem;letter-spacing:.11em;
+    text-transform:uppercase;padding:9px 0;color:#3E3932;
+  }
+  .nav a::after{
+    content:"";position:absolute;left:0;bottom:3px;width:100%;height:2px;background:var(--red);
+    transform:scaleX(0);transform-origin:right;transition:transform .3s cubic-bezier(.22,1,.36,1);
+  }
+  .nav a:hover::after{transform:scaleX(1);transform-origin:left}
+  .header-actions{display:flex;align-items:center;gap:14px}
+  .lang-switch{display:flex;align-items:center;gap:2px}
+  .lang-switch button{
+    border:0;background:none;min-width:31px;min-height:32px;padding:6px 4px;cursor:pointer;
+    font-family:var(--mono);font-size:.55rem;letter-spacing:.04em;color:var(--muted);
+    border-bottom:2px solid transparent;
+  }
+  .lang-switch button.is-active{color:var(--red-deep);border-bottom-color:var(--red)}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    min-height:47px;padding:0 20px;border:2px solid var(--ink);text-decoration:none;cursor:pointer;
+    font-family:var(--mono);font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;
+    background:var(--paper);color:var(--ink);transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+  }
+  .btn:hover{transform:translate(-2px,-2px)}
+  .btn-red{background:var(--red);color:var(--paper);box-shadow:5px 5px 0 var(--ink)}
+  .btn-red:hover{box-shadow:7px 7px 0 var(--ink)}
+  .btn-acid{background:var(--acid);color:var(--ink);box-shadow:5px 5px 0 var(--ink)}
+  .btn-small{min-height:42px;padding:0 15px;font-size:.56rem}
+  .menu-toggle{
+    display:none;width:46px;height:46px;padding:0;border:2px solid var(--ink);background:var(--paper);
+    cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px;
+  }
+  .menu-toggle span{display:block;width:19px;height:2px;background:var(--ink);transition:transform .25s ease,opacity .25s ease}
+  .menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+  /* Hero */
+  .hero{padding:clamp(38px,5vw,70px) 0 0;position:relative;overflow:hidden}
+  .hero-grid{
+    display:grid;grid-template-columns:1.03fr .97fr;gap:clamp(34px,6vw,82px);align-items:center;
+    min-height:calc(100svh - var(--header-h) - 80px);
+  }
+  .eyebrow{
+    display:flex;align-items:center;gap:12px;margin:0;
+    font-family:var(--mono);font-size:.61rem;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);
+  }
+  .eyebrow::before{content:"";width:34px;height:2px;background:var(--red);flex:0 0 34px}
+  .hero h1{
+    font-family:var(--display);font-weight:400;text-transform:uppercase;
+    font-size:clamp(4.6rem,10.8vw,10.8rem);line-height:1.05;letter-spacing:-.035em;
+    margin:24px 0 26px;max-width:9ch;
+  }
+  .hero h1 span{display:block}
+  .hero h1 .outline{color:var(--paper);background:var(--paper);-webkit-text-stroke:2px var(--ink)}
+  .hero h1 .red{color:var(--red)}
+  .hero .lead{max-width:43ch;margin:0;color:#3D3831;font-size:clamp(.98rem,1.25vw,1.13rem);line-height:1.6}
+  .hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:18px 20px;margin-top:31px}
+  .hero-note{
+    margin:26px 0 0;display:flex;flex-wrap:wrap;gap:8px 15px;
+    font-family:var(--mono);font-size:.54rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);
+  }
+  .hero-note span{display:inline-flex;align-items:center;gap:8px}
+  .hero-note span::before{content:"";width:5px;height:5px;background:var(--red);display:inline-block}
+  .hero-visual{position:relative;width:100%;max-width:590px;justify-self:end}
+  .poster{
+    position:relative;overflow:hidden;border:2px solid var(--ink);background:var(--ink);isolation:isolate;
+  }
+  .poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+  .photo-shade{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(to top,rgba(10,10,10,.62),rgba(10,10,10,.02) 56%,rgba(10,10,10,.16))}
+  .poster-hero .photo-img{object-position:center top;filter:brightness(.94) contrast(1.04) saturate(.9)}
+  .p1 img{object-position:center top}
+  .p5 img{object-position:center 44%;filter:grayscale(1) contrast(1.12) brightness(.92)}
+  .poster-hero{
+    aspect-ratio:4/5;transform:rotate(1.3deg);box-shadow:14px 14px 0 var(--ink);
+  }
+  .p0{
+    background:
+      radial-gradient(circle at 55% 37%, var(--red) 0 23%, transparent 23.4%),
+      repeating-linear-gradient(90deg, transparent 0 59px, rgba(233,227,214,.13) 59px 60px),
+      var(--ink);
+  }
+  .p0::before{
+    content:"";position:absolute;left:9%;right:9%;top:54%;bottom:9%;
+    border:1px dashed rgba(233,227,214,.52);
+  }
+  .poster-hero::after{
+    content:"";position:absolute;width:44%;aspect-ratio:1;border:2px solid var(--acid);
+    border-radius:50%;right:-13%;bottom:-14%;opacity:.8;
+  }
+  .ph-num{
+    position:absolute;top:13px;left:15px;z-index:2;
+    font-family:var(--display);font-size:clamp(4.5rem,8vw,8rem);line-height:.8;color:var(--paper);
+  }
+  .poster-hero .ph-num{color:var(--acid);font-size:clamp(6rem,10vw,10rem)}
+  .poster-hero .ph-vert{top:64px}
+  .ph-label{
+    position:absolute;left:15px;bottom:16px;z-index:2;max-width:75%;
+    font-family:var(--mono);font-size:.58rem;line-height:1.5;letter-spacing:.1em;text-transform:uppercase;color:var(--paper);
+  }
+  .ph-vert{
+    position:absolute;right:12px;top:15px;z-index:2;writing-mode:vertical-rl;
+    font-family:var(--mono);font-size:.5rem;letter-spacing:.13em;text-transform:uppercase;color:rgba(233,227,214,.72);
+  }
+  .ph-stamp{
+    position:absolute;right:16px;bottom:16px;z-index:3;width:92px;height:92px;border-radius:50%;
+    display:grid;place-items:center;text-align:center;padding:8px;
+    border:1px solid var(--paper);background:rgba(10,10,10,.62);color:var(--paper);
+    font-family:var(--mono);font-size:.48rem;line-height:1.4;letter-spacing:.08em;text-transform:uppercase;
+    transform:rotate(-10deg);
+  }
+  .tape{
+    position:absolute;z-index:4;top:12px;right:12px;transform:rotate(3deg);
+    background:var(--acid);color:var(--ink);border:1px solid var(--ink);
+    font-family:var(--mono);font-size:.5rem;letter-spacing:.08em;text-transform:uppercase;
+    padding:6px 24px;white-space:nowrap;
+  }
+  .hero-foot{
+    display:flex;align-items:center;justify-content:space-between;gap:20px;
+    padding:19px 0 24px;margin-top:clamp(32px,5vw,60px);
+    border-top:1px solid var(--line);font-family:var(--mono);font-size:.54rem;
+    letter-spacing:.1em;text-transform:uppercase;color:var(--muted);
+  }
+  .hero-foot span:last-child{text-align:right}
+
+  /* Ticker */
+  .ticker{
+    background:var(--ink);color:var(--paper);border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);
+    overflow:hidden;padding:11px 0;
+  }
+  .ticker-track{display:flex;width:max-content;animation:ticker 26s linear infinite}
+  .ticker-track span{
+    display:inline-flex;align-items:center;gap:18px;padding:0 19px;white-space:nowrap;
+    font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;
+  }
+  .ticker-track span::after{content:"✶";color:var(--red);font-size:.8rem}
+  @keyframes ticker{to{transform:translateX(-50%)}}
+
+  /* Manifest */
+  .manifest{background:var(--ink);color:var(--paper);padding:clamp(70px,10vw,130px) 0;position:relative;overflow:hidden}
+  .manifest::before{
+    content:"";position:absolute;top:-50px;right:-90px;width:260px;height:260px;
+    border:2px solid var(--red);border-radius:50%;opacity:.75;
+  }
+  .manifest::after{
+    content:"";position:absolute;left:0;bottom:0;width:34%;height:9px;background:var(--red);
+  }
+  .manifest-grid{display:grid;grid-template-columns:.86fr 1.14fr;gap:clamp(38px,7vw,100px);align-items:start;position:relative;z-index:1}
+  .manifest .eyebrow{color:#BDB6A8}
+  .manifest .eyebrow::before{background:var(--acid)}
+  .manifest h2{
+    font-family:var(--display);font-weight:400;text-transform:uppercase;
+    font-size:clamp(3.3rem,7vw,7.1rem);line-height:.92;letter-spacing:-.03em;margin:24px 0 0;
+  }
+  .manifest h2 em{font-style:normal;color:var(--acid)}
+  .manifest h2 > span,.manifest h2 > em{display:block;position:relative}
+  .manifest h2 > span{background:var(--ink);z-index:2}
+  .manifest h2 > em{z-index:1}
+  .manifest-copy{max-width:530px}
+  .manifest-copy > p{color:#C9C2B5;line-height:1.7;margin:0 0 32px;font-size:clamp(.98rem,1.2vw,1.1rem)}
+  .point{display:grid;grid-template-columns:38px 1fr;gap:17px;padding:18px 0;border-top:1px solid rgba(243,238,228,.18)}
+  .point b{font-family:var(--mono);font-size:.62rem;color:var(--acid);font-weight:400;padding-top:3px}
+  .point span{font-family:var(--display);font-size:clamp(1.4rem,2.2vw,2.1rem);line-height:1.1;text-transform:uppercase;letter-spacing:.015em}
+  .manifest-sign{
+    margin-top:34px;font-family:var(--mono);font-size:.54rem;letter-spacing:.11em;text-transform:uppercase;color:#8F897D;
+  }
+
+  /* Drop */
+  .drop{padding:clamp(70px,10vw,130px) 0;background:var(--paper);position:relative}
+  .section-head{display:grid;grid-template-columns:1fr auto;gap:28px;align-items:end;margin-bottom:42px}
+  .section-head h2{
+    font-family:var(--display);font-weight:400;text-transform:uppercase;
+    font-size:clamp(3.2rem,8vw,8rem);line-height:1;letter-spacing:-.035em;margin:18px 0 0;
+  }
+  .section-head h2 em{font-style:normal;color:var(--red)}
+  html[lang="es"] #drop-title em{padding-top:54px}
+  .section-head h2 > span,.section-head h2 > em{display:block;position:relative}
+  .section-head h2 > span{background:var(--paper);z-index:2}
+  .section-head h2 > em{z-index:1}
+  .section-side{
+    max-width:210px;font-family:var(--mono);font-size:.57rem;line-height:1.65;
+    letter-spacing:.06em;text-transform:uppercase;color:var(--muted);text-align:right;
+  }
+  .section-side strong{display:block;color:var(--ink);font-weight:500;margin-bottom:5px}
+  .drop-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(34px,6vw,80px) clamp(26px,5vw,66px)}
+  .look{min-width:0}
+  .look:nth-child(even){margin-top:clamp(40px,7vw,92px)}
+  .look-poster{aspect-ratio:4/5;transition:transform .35s cubic-bezier(.22,1,.36,1)}
+  .look:hover .look-poster{transform:translate(-5px,-5px)}
+  .look-poster::after{
+    content:"";position:absolute;inset:0;background:rgba(215,38,30,0);transition:background .3s ease;z-index:1;
+  }
+  .look:hover .look-poster::after{background:rgba(215,38,30,.13)}
+  .p1{background:radial-gradient(circle at 56% 34%, var(--red) 0 22%, transparent 22.4%),repeating-linear-gradient(90deg,transparent 0 47px,rgba(233,227,214,.1) 47px 48px),var(--ink)}
+  .p2{background:radial-gradient(circle,var(--ink) 1px,transparent 1.4px) 0 0/9px 9px,var(--acid)}
+  .p2 img{object-position:center 42%;filter:grayscale(1) contrast(1.12) brightness(.92)}
+  .p2 .ph-num,.p2 .ph-label,.p2 .ph-vert{color:var(--paper)}
+  .p2::after{border-color:var(--ink)!important}
+  .p3{background:var(--paper)}
+  .p3 img{object-position:center 42%;mix-blend-mode:multiply;filter:grayscale(1) contrast(1.05)}
+  .p3 .ph-num,.p3 .ph-vert{color:var(--ink)}
+  .p3 .ph-label{color:var(--ink)}
+  .p4{background:var(--paper)}
+  .p4 img{object-position:center 30%;filter:saturate(.92) contrast(1.04)}
+  .p4 .ph-num,.p4 .ph-label,.p4 .ph-vert{color:var(--paper);text-shadow:0 1px 3px rgba(0,0,0,.38)}
+  .look-poster .ph-num{font-size:clamp(4.5rem,7vw,7rem)}
+  .look-poster .ph-stamp{
+    width:74px;height:74px;font-size:.43rem;right:12px;bottom:12px;
+  }
+  .look-meta{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:start;padding:17px 0 0;border-top:2px solid var(--ink);margin-top:16px}
+  .look-kicker{font-family:var(--mono);font-size:.52rem;letter-spacing:.11em;text-transform:uppercase;color:var(--red-deep);margin:0 0 5px}
+  .look h3{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(1.7rem,2.8vw,2.7rem);line-height:.95;letter-spacing:-.02em;margin:0}
+  .look-desc{font-family:var(--mono);font-size:.54rem;line-height:1.55;letter-spacing:.03em;color:var(--muted);margin:7px 0 0}
+  .look-cta{
+    display:inline-flex;align-items:center;min-height:44px;
+    font-family:var(--mono);font-size:.58rem;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;
+    border-bottom:2px solid var(--red);padding:0 0 5px;white-space:nowrap;color:var(--ink);
+  }
+  .look-cta:hover{color:var(--red-deep)}
+
+  .look-wide{
+    grid-column:1/-1;display:grid;grid-template-columns:.92fr 1.08fr;
+    gap:clamp(30px,6vw,80px);align-items:center;margin-top:clamp(18px,3vw,38px);
+  }
+  .look-wide .look-poster{aspect-ratio:1/1;box-shadow:10px 10px 0 var(--ink)}
+  .look-wide .look-meta{
+    display:flex;flex-direction:column;align-items:flex-start;gap:22px;
+    border-top:2px solid var(--ink);padding-top:18px;margin-top:0;
+  }
+  .look-wide h3{font-size:clamp(2.8rem,5.3vw,5.5rem);max-width:9ch}
+  .look-wide .look-cta{align-self:flex-end}
+
+  .drop-note{
+    display:flex;justify-content:space-between;gap:22px;margin-top:55px;padding-top:18px;border-top:1px solid var(--line);
+    font-family:var(--mono);font-size:.54rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);
+  }
+
+
+  /* Lookbook */
+  .lookbook{padding:clamp(70px,10vw,120px) 0;background:var(--ink);color:var(--paper);border-top:2px solid var(--ink)}
+  .lookbook .eyebrow{color:var(--acid)}
+  .lookbook .section-head h2 > span{background:var(--ink);color:var(--paper)}
+  .lookbook .section-head h2 > em{color:var(--red)}
+  .lookbook .section-side{color:#BDB6A8}
+  .lookbook .section-side strong{color:var(--paper)}
+  .lookbook-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,1.8vw,22px)}
+  .lookbook-item{min-width:0;margin:0}
+  .lookbook-img{position:relative;aspect-ratio:3/4;overflow:hidden;background:#111;box-shadow:6px 6px 0 rgba(233,227,214,.18)}
+  .lookbook-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s cubic-bezier(.22,1,.36,1),filter .5s}
+  .lookbook-item:hover .lookbook-img img{transform:scale(1.025);filter:contrast(1.04)}
+  .lookbook-item figcaption{display:flex;gap:9px;align-items:baseline;padding:10px 0 0;border-top:1px solid rgba(243,238,228,.22);margin-top:9px;font-family:var(--mono);font-size:.5rem;line-height:1.5;letter-spacing:.06em;text-transform:uppercase;color:#D8D1C3}
+  .lookbook-item figcaption b{color:var(--acid);font-weight:400;flex-shrink:0}
+
+  /* Process */
+  .process{padding:clamp(70px,10vw,120px) 0;background:var(--paper-2);border-top:2px solid var(--ink)}
+  .process-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(36px,7vw,90px);align-items:center}
+  .process-poster{aspect-ratio:4/5;background:var(--red);box-shadow:12px 12px 0 var(--ink);transform:rotate(-1deg)}
+  .process-poster::before{
+    content:"";position:absolute;inset:12px;border:1px dashed rgba(233,227,214,.7);
+  }
+  .process-poster .ph-num{color:var(--paper)}
+  .process-poster .ph-label{color:var(--paper)}
+  .process-poster .ph-vert{color:rgba(233,227,214,.75)}
+  .process-copy h2{
+    font-family:var(--display);font-weight:400;text-transform:uppercase;
+    font-size:clamp(3rem,6.6vw,6.6rem);line-height:.92;letter-spacing:-.03em;margin:20px 0 25px;
+  }
+  .process-copy h2 em{font-style:normal;color:var(--red)}
+  .process-copy h2 > span,.process-copy h2 > em{display:block;position:relative}
+  .process-copy h2 > span{background:var(--paper-2);z-index:2}
+  .process-copy h2 > em{z-index:1}
+  .process-copy > p{max-width:50ch;color:#3E3932;line-height:1.7;margin:0 0 30px}
+  .steps{display:grid;grid-template-columns:1fr 1fr;gap:0 30px;border-top:2px solid var(--ink)}
+  .step{padding:17px 0 18px;border-bottom:1px solid var(--line-strong)}
+  .step b{display:block;font-family:var(--display);font-weight:400;color:var(--red);font-size:1.5rem;line-height:1;margin-bottom:7px}
+  .step h3{font-family:var(--mono);font-size:.61rem;letter-spacing:.1em;text-transform:uppercase;margin:0 0 5px}
+  .step p{font-family:var(--mono);font-size:.53rem;line-height:1.55;color:var(--muted);margin:0}
+
+  /* Custom */
+  .custom{padding:clamp(70px,10vw,130px) 0;background:var(--red);color:var(--paper);position:relative;overflow:hidden}
+  .custom::before{
+    content:"";position:absolute;inset:0;pointer-events:none;opacity:.22;
+    background:repeating-linear-gradient(-45deg,transparent 0 28px,rgba(10,10,10,.45) 28px 30px);
+  }
+  .custom-inner{position:relative;z-index:1;max-width:1000px}
+  .custom .eyebrow{color:#FFF7E9}
+  .custom .eyebrow::before{background:var(--acid)}
+  .custom h2{
+    font-family:var(--display);font-weight:400;text-transform:uppercase;
+    font-size:clamp(3.6rem,9vw,9.5rem);line-height:.92;letter-spacing:-.035em;margin:22px 0 27px;
+  }
+  .custom h2 em{font-style:normal;color:var(--acid)}
+  .custom h2 > span,.custom h2 > em{display:block;position:relative}
+  .custom h2 > span{background:var(--red);z-index:2}
+  .custom h2 > em{z-index:1}
+  .custom p{max-width:55ch;color:#FFF7E9;line-height:1.7;margin:0 0 30px;font-size:clamp(1rem,1.3vw,1.1rem)}
+  .custom .btn{background:var(--acid);color:var(--ink);border-color:var(--ink);box-shadow:6px 6px 0 var(--ink)}
+  .custom .btn:hover{box-shadow:8px 8px 0 var(--ink)}
+  .custom-note{font-family:var(--mono);font-size:.53rem;letter-spacing:.08em;text-transform:uppercase;color:#FFF7E9;margin-top:25px}
+
+  /* Contact */
+  .contact{padding:clamp(70px,10vw,130px) 0 55px;background:var(--paper)}
+  .contact-top{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:end;margin-bottom:45px}
+  .contact h2{
+    font-family:var(--display);font-weight:400;text-transform:uppercase;
+    font-size:clamp(4.2rem,12vw,12rem);line-height:.78;letter-spacing:-.04em;margin:18px 0 0;
+  }
+  .contact h2 em{font-style:normal;color:var(--red)}
+  .contact-side{max-width:230px;font-family:var(--mono);font-size:.55rem;line-height:1.65;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;text-align:right}
+  .contact-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(34px,7vw,95px);align-items:start;border-top:2px solid var(--ink);padding-top:28px}
+  .contact-copy p{max-width:44ch;line-height:1.7;color:#3E3932;margin:0}
+  .contact-links{display:flex;flex-direction:column;border-top:2px solid var(--ink)}
+  .contact-link{
+    display:flex;align-items:center;justify-content:space-between;gap:20px;
+    text-decoration:none;padding:18px 0;border-bottom:1px solid var(--line-strong);
+    font-family:var(--display);font-size:clamp(2rem,4vw,3.7rem);line-height:.9;text-transform:uppercase;
+    letter-spacing:-.015em;transition:color .2s ease;
+  }
+  .contact-link:hover{color:var(--red-deep)}
+  .contact-link small{font-family:var(--mono);font-size:.52rem;letter-spacing:.08em;color:var(--muted);text-transform:uppercase;text-align:right;line-height:1.5}
+  .contact-link .arrow{font-family:var(--body);font-size:1.2em;color:var(--red);line-height:1}
+
+  /* Footer */
+  .site-footer{background:var(--ink);color:var(--paper);padding:36px 0 24px}
+  .footer-grid{display:grid;grid-template-columns:1.3fr 1fr auto;gap:30px;align-items:start}
+  .footer-logo{margin-bottom:26px}
+  .footer-logo img{display:block;width:min(240px,62vw);height:auto}
+  .footer-brand{display:flex;align-items:center;gap:13px}
+  .footer-brand .brand-stamp{background:var(--acid);color:var(--ink);border-color:var(--paper)}
+  .footer-brand strong{display:block;font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:1.15rem;line-height:.9;letter-spacing:.02em}
+  .footer-brand small{display:block;margin-top:5px;font-family:var(--mono);font-size:.48rem;letter-spacing:.1em;color:#9F998D}
+  .footer-nav{display:flex;flex-wrap:wrap;gap:12px 18px}
+  .footer-nav a{font-family:var(--mono);font-size:.55rem;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:#C9C2B5}
+  .footer-nav a:hover{color:var(--acid)}
+  .footer-lang{display:flex;gap:2px;justify-content:flex-end}
+  .footer-lang button{border:0;background:none;color:#9F998D;font-family:var(--mono);font-size:.55rem;padding:5px;cursor:pointer}
+  .footer-lang button.is-active{color:var(--acid);border-bottom:1px solid var(--acid)}
+  .footer-bottom{display:flex;justify-content:space-between;gap:20px;margin-top:35px;padding-top:14px;border-top:1px solid rgba(243,238,228,.18);font-family:var(--mono);font-size:.49rem;letter-spacing:.07em;text-transform:uppercase;color:#8F897D}
+  .footer-bottom span:last-child{text-align:right}
+
+  /* Mobile menu */
+  .mobile-menu{
+    position:fixed;inset:0;z-index:120;background:var(--ink);color:var(--paper);
+    padding:20px 0 30px;display:flex;flex-direction:column;
+    opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s ease,visibility .25s ease;
+  }
+  body.menu-open{overflow:hidden}
+  body.menu-open .mobile-menu{opacity:1;visibility:visible;pointer-events:auto}
+  .mobile-menu .wrap{display:flex;flex-direction:column;height:100%}
+  .mobile-menu-head{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:48px}
+  .mobile-menu-head .brand-stamp{background:var(--acid);color:var(--ink);border-color:var(--paper)}
+  .menu-close{width:46px;height:46px;border:1px solid rgba(243,238,228,.5);background:none;color:var(--paper);font-size:1.4rem;cursor:pointer}
+  .mobile-menu nav{display:flex;flex-direction:column;margin-top:8vh}
+  .mobile-menu nav a{
+    font-family:var(--display);font-size:clamp(3.2rem,13vw,5.2rem);line-height:.88;text-transform:uppercase;
+    text-decoration:none;padding:14px 0;border-bottom:1px solid rgba(243,238,228,.18);
+  }
+  .mobile-menu nav a:hover{color:var(--acid)}
+  .mobile-menu-bottom{margin-top:auto;padding-top:30px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px}
+  .mobile-lang{display:flex;gap:3px}
+  .mobile-lang button{border:0;background:none;color:#BDB6A8;font-family:var(--mono);font-size:.6rem;min-width:40px;min-height:44px;padding:0 8px;cursor:pointer}
+  .mobile-lang button.is-active{color:var(--acid);border-bottom:1px solid var(--acid)}
+  .mobile-menu .btn{color:var(--paper);border-color:var(--paper);background:transparent}
+
+  /* Toast */
+  .toast{
+    position:fixed;left:50%;bottom:22px;z-index:200;max-width:calc(100vw - 36px);
+    transform:translate(-50%,16px);opacity:0;pointer-events:none;
+    background:var(--ink);color:var(--paper);border:1px solid var(--paper);
+    padding:12px 16px;font-family:var(--mono);font-size:.62rem;line-height:1.45;text-align:center;
+    transition:opacity .25s ease,transform .25s ease;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  @media (max-width: 1080px){
+    .nav{gap:16px}
+    .nav a{font-size:.54rem}
+    .header-inner{gap:14px}
+    .wordmark{font-size:1.05rem}
+  }
+  @media (max-width: 920px){
+    :root{--wrap:min(100% - 40px, 720px)}
+    .nav,.header-actions .lang-switch,.header-actions .btn{display:none}
+    .menu-toggle{display:flex}
+    .hero-grid{grid-template-columns:1fr;min-height:auto;gap:38px}
+    .hero h1{max-width:12ch}
+    .hero-visual{justify-self:start;max-width:560px;width:88%}
+    .hero-foot{margin-top:38px}
+    .manifest-grid,.process-grid,.contact-grid{grid-template-columns:1fr}
+    .manifest-copy{max-width:650px}
+    .process-poster{max-width:500px;width:82%}
+    .contact-side{text-align:left;max-width:350px}
+    .contact-top{grid-template-columns:1fr}
+    .footer-grid{grid-template-columns:1fr 1fr}
+    .footer-lang{justify-content:flex-start;grid-column:2;grid-row:2}
+    .footer-bottom{flex-direction:column;gap:8px}
+    .footer-bottom span:last-child{text-align:left}
+  }
+  @media (max-width: 680px){
+    :root{--wrap:calc(100% - 32px);--header-h:68px}
+    .brand-stamp{width:37px;height:37px;flex-basis:37px;font-size:.93rem}
+    .wordmark{font-size:.95rem}
+    .wordmark small{font-size:.4rem}
+    .hero{padding-top:29px}
+    .hero h1{font-size:clamp(4rem,18vw,6.3rem);margin-top:19px}
+    .hero .lead{font-size:.96rem}
+    .hero-actions{gap:12px}
+    .hero-actions .btn{width:100%}
+    .hero-note{font-size:.48rem}
+    .hero-visual{width:92%}
+    .poster-hero{box-shadow:9px 9px 0 var(--ink)}
+    .ph-stamp{width:76px;height:76px;font-size:.4rem}
+    .hero-foot{font-size:.48rem;flex-direction:column;align-items:flex-start;gap:7px;padding-bottom:20px}
+    .hero-foot span:last-child{text-align:left}
+    .manifest h2{font-size:clamp(2.9rem,15vw,5.4rem)}
+    .section-head{grid-template-columns:1fr;gap:16px;margin-bottom:30px}
+    .section-head h2{font-size:clamp(2.9rem,14vw,5.5rem)}
+    .section-side{text-align:left;max-width:300px}
+    .drop-grid{grid-template-columns:1fr;gap:42px}
+    .look:nth-child(even){margin-top:0}
+  
+    .look-wide{grid-template-columns:1fr;gap:22px}
+    .look-wide h3{max-width:none}
+    .look-wide .look-cta{align-self:flex-start}
+    .lookbook-grid{grid-template-columns:repeat(2,1fr)}
+    .drop-note{flex-direction:column;gap:7px;margin-top:35px}
+    .process-copy h2{font-size:clamp(2.9rem,14vw,5rem)}
+    .steps{gap:0 16px}
+    .step span{font-size:.52rem}
+    .custom h2{font-size:clamp(3.1rem,16vw,5.6rem)}
+    .contact h2{font-size:clamp(4.1rem,20vw,7rem)}
+    .contact-link{font-size:clamp(1.8rem,9vw,3rem)}
+    .contact-link small{font-size:.46rem}
+    .lookbook-grid{grid-template-columns:1fr;gap:22px}
+    .footer-grid{grid-template-columns:1fr}
+    .footer-lang{grid-column:auto;grid-row:auto}
+    .footer-bottom{font-size:.46rem}
+    .mobile-menu nav{margin-top:5vh}
+  }
+  @media (max-width:350px){
+    .brand{gap:8px}
+    .header-inner{gap:8px}
+    .wordmark{font-size:.86rem}
+    .wordmark small{display:none}
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+    .js [data-reveal]{opacity:1;transform:none}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="a11y.skip">Salta al contenido</a>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="Salvajes Kosturas — inicio" data-i18n-aria-label="brand.aria">
+      <span class="brand-stamp brand-stamp--emblem" aria-hidden="true"><img src="assets/images/logo-skull.png" alt=""></span>
+      <span class="wordmark">SALVAJES <em>KOSTURAS</em><small data-i18n="brand.tag">Costura independiente · Ediciones pequeñas</small></span>
+    </a>
+    <nav class="nav" aria-label="Principal" data-i18n-aria-label="nav.aria">
+      <a href="#drop" data-i18n="nav.drop">Drop 01</a>
+      <a href="#lookbook" data-i18n="nav.lookbook">Lookbook</a>
+      <a href="#manifest" data-i18n="nav.manifest">Manifiesto</a>
+      <a href="#custom" data-i18n="nav.custom">A medida</a>
+      <a href="#contact" data-i18n="nav.contact">Contacto</a>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Idioma" data-i18n-aria-label="lang.label">
+        
+        
+        
+      <button type="button" data-lang="es" aria-pressed="true" title="Español" class="is-active">ES</button><button type="button" data-lang="ca" aria-pressed="false" title="Català" class="">CA</button><button type="button" data-lang="en" aria-pressed="false" title="English">EN</button></div>
+      <a class="btn btn-red btn-small" href="#contact" data-contact="whatsapp" data-i18n="nav.cta">Encargar</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Menú" data-i18n-aria-label="menu.label">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-copy is-visible" data-reveal="">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Costura independiente · ediciones pequeñas</p>
+          <h1 id="hero-title">
+            <span class="red" data-i18n="hero.line1">NO</span>
+            <span class="outline" data-i18n="hero.line2">PEDIMOS</span>
+            <span data-i18n="hero.line3">PERMISO.</span>
+          </h1>
+          <p class="lead" data-i18n="hero.lead">Pistoleras, corsés y sastrería de barrio. Cosido a mano, en ediciones pequeñas, para cuerpos que no caben en una talla.</p>
+          <div class="hero-actions">
+            <a class="btn btn-red" href="#drop" data-i18n="hero.cta1">Ver el drop</a>
+            <a class="btn" href="#custom" data-i18n="hero.cta2">Encargar una pieza</a>
+          </div>
+          <p class="hero-note">
+            <span data-i18n="hero.note">Hecho a mano. Sin dos iguales.</span>
+            <span data-i18n="hero.note2">Edición limitada.</span>
+          </p>
+        </div>
+        <div class="hero-visual is-visible" data-reveal="">
+          <div class="poster poster-hero p0">
+            <img class="photo-img" src="assets/images/vestido-pistolera.jpg" alt="Modelo con vestido largo de rayas rojas y negras, medias de encaje negro y botas de combate" width="646" height="1199" fetchpriority="high" data-i18n-alt="hero.imgAlt">
+            <span class="photo-shade" aria-hidden="true"></span>
+            <span class="tape" data-i18n="hero.tape">DROP 01 / 2026</span>
+            <span class="ph-num">01</span>
+            <span class="ph-label" data-i18n-html="hero.posterLabel">Pistoleras<br>y compañía</span>
+            <span class="ph-vert" data-i18n="hero.vertical">SALVAJES KOSTURAS · HECHO A MANO</span>
+            <span class="ph-stamp" data-i18n="hero.stamp">HECHO A MANO</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-foot">
+        <span data-i18n="hero.foot1">Ropa punk y alternativa · ediciones pequeñas</span>
+        <span data-i18n="hero.foot2">Hecho a mano / sin temporadas</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span data-i18n="ticker.1">SALVAJES KOSTURAS</span>
+      <span data-i18n="ticker.2">HECHO A MANO</span>
+      <span data-i18n="ticker.3">PIEZAS ÚNICAS</span>
+      <span data-i18n="ticker.4">SIN TEMPORADAS</span>
+      <span data-i18n="ticker.1">SALVAJES KOSTURAS</span>
+      <span data-i18n="ticker.2">HECHO A MANO</span>
+      <span data-i18n="ticker.3">PIEZAS ÚNICAS</span>
+      <span data-i18n="ticker.4">SIN TEMPORADAS</span>
+    </div>
+  </div>
+
+  <section class="manifest" id="manifest" aria-labelledby="manifest-title">
+    <div class="wrap manifest-grid">
+      <div data-reveal="">
+        <p class="eyebrow" data-i18n="manifest.eyebrow">Manifiesto</p>
+        <h2 id="manifest-title">
+          <span data-i18n="manifest.title1">NO HACEMOS TEMPORADAS.</span>
+          <em data-i18n="manifest.title2">HACEMOS PIEZAS.</em>
+        </h2>
+        <p class="manifest-sign" data-i18n="manifest.sign">SALVAJES KOSTURAS / 2026</p>
+      </div>
+      <div class="manifest-copy" data-reveal="">
+        <p data-i18n="manifest.p">Cada pieza empieza con una conversación y termina en la calle. Sin prisa, sin stock, sin dos iguales. La ropa no es una temporada: es una forma de decir que estás aquí.</p>
+        <div class="point"><b>01</b><span data-i18n="manifest.p1">Una pieza, una persona.</span></div>
+        <div class="point"><b>02</b><span data-i18n="manifest.p2">Tela que ya existía.</span></div>
+        <div class="point"><b>03</b><span data-i18n="manifest.p3">Costuras a la vista.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="drop" id="drop" aria-labelledby="drop-title">
+    <div class="wrap">
+      <div class="section-head" data-reveal="">
+        <div>
+          <p class="eyebrow" data-i18n="drop.eyebrow">Drop 01</p>
+          <h2 id="drop-title"><span data-i18n="drop.title1">PISTOLERAS</span><em data-i18n="drop.title2">&amp; COMPAÑÍA</em></h2>
+        </div>
+        <p class="section-side"><strong data-i18n="drop.sideTitle">Cinco piezas.</strong><span data-i18n="drop.sideText">Ninguna repetida. Disponibilidad y precio por DM.</span></p>
+      </div>
+
+      <div class="drop-grid">
+        <article class="look" data-reveal="">
+          <div class="poster look-poster p1">
+            <img src="assets/images/vestido-pistolera.jpg" alt="Vestido largo de rayas rojas y negras con medias de encaje y botas de combate" width="646" height="1199" loading="lazy" data-i18n-alt="product1.imgAlt">
+            <span class="photo-shade" aria-hidden="true"></span>
+            <span class="ph-num">01</span>
+            <span class="ph-label" data-i18n-html="product1.poster">Pistolera<br>look 01</span>
+            <span class="ph-vert">SALVAJES / DROP 01</span>
+            <span class="ph-stamp" data-i18n="product1.tag">PIEZA ÚNICA</span>
+          </div>
+          <div class="look-meta">
+            <div>
+              <p class="look-kicker" data-i18n="product1.kicker">Pieza única · a medida</p>
+              <h3 data-i18n="product1.name">Vestido Pistolera</h3>
+              <p class="look-desc" data-i18n="product1.desc">Punto de rayas · botón · acabado a mano</p>
+            </div>
+            <a class="look-cta" href="#contact" data-contact="instagram" data-i18n="drop.cta">Consultar</a>
+          </div>
+        </article>
+
+        <article class="look" data-reveal="">
+          <div class="poster look-poster p2">
+            <img src="assets/images/corset-guerra.jpg" alt="Corsé de charol negro con tirantes anchos y detalles metálicos, sobre un maniquí" width="1280" height="1280" loading="lazy" data-i18n-alt="product2.imgAlt">
+            <span class="photo-shade" aria-hidden="true"></span>
+            <span class="ph-num">02</span>
+            <span class="ph-label" data-i18n-html="product2.poster">Corsé<br>de guerra</span>
+            <span class="ph-vert">SALVAJES / DROP 01</span>
+            <span class="ph-stamp" data-i18n="product2.tag">A MANO</span>
+          </div>
+          <div class="look-meta">
+            <div>
+              <p class="look-kicker" data-i18n="product2.kicker">Estructura · ajuste a medida</p>
+              <h3 data-i18n="product2.name">Corsé de Guerra</h3>
+              <p class="look-desc" data-i18n="product2.desc">Charol · cremalleras · ojales metálicos</p>
+            </div>
+            <a class="look-cta" href="#contact" data-contact="instagram" data-i18n="drop.cta">Consultar</a>
+          </div>
+        </article>
+
+        <article class="look" data-reveal="">
+          <div class="poster look-poster p3">
+            <img src="assets/images/vestido-hebillas.jpg" alt="Vestido negro de satén con hebillas doradas, sobre un maniquí" width="1280" height="1280" loading="lazy" data-i18n-alt="product3.imgAlt">
+            <span class="ph-num">03</span>
+            <span class="ph-label" data-i18n-html="product3.poster">Vestido<br>de hebillas</span>
+            <span class="ph-vert">SALVAJES / DROP 01</span>
+            <span class="ph-stamp" data-i18n="product3.tag">A MANO</span>
+          </div>
+          <div class="look-meta">
+            <div>
+              <p class="look-kicker" data-i18n="product3.kicker">Satén · hebillas · corte cruzado</p>
+              <h3 data-i18n="product3.name">Vestido de Hebillas</h3>
+              <p class="look-desc" data-i18n="product3.desc">Satén · hebillas metálicas · forro</p>
+            </div>
+            <a class="look-cta" href="#contact" data-contact="instagram" data-i18n="drop.cta">Consultar</a>
+          </div>
+        </article>
+
+        <article class="look" data-reveal="">
+          <div class="poster look-poster p4">
+            <img src="assets/images/arnes-rosas.jpg" alt="Arnés de tela negra con rosas rojas y calaveras, sobre un maniquí" width="960" height="1280" loading="lazy" data-i18n-alt="product4.imgAlt">
+            <span class="photo-shade" aria-hidden="true"></span>
+            <span class="ph-num">04</span>
+            <span class="ph-label" data-i18n-html="product4.poster">Arnés<br>de rosas</span>
+            <span class="ph-vert">SALVAJES / DROP 01</span>
+            <span class="ph-stamp" data-i18n="product4.tag">A MANO</span>
+          </div>
+          <div class="look-meta">
+            <div>
+              <p class="look-kicker" data-i18n="product4.kicker">Rosas y calaveras · cremalleras</p>
+              <h3 data-i18n="product4.name">Arnés de Rosas</h3>
+              <p class="look-desc" data-i18n="product4.desc">Tela · cremalleras · botones a presión</p>
+            </div>
+            <a class="look-cta" href="#contact" data-contact="instagram" data-i18n="drop.cta">Consultar</a>
+          </div>
+        </article>
+
+        <article class="look look-wide" data-reveal="">
+          <div class="poster look-poster p5">
+            <img src="assets/images/arnes-engranaje.jpg" alt="Arnés de charol negro con un engranaje metálico en la espalda, sobre un maniquí" width="1280" height="1280" loading="lazy" data-i18n-alt="product5.imgAlt">
+            <span class="photo-shade" aria-hidden="true"></span>
+            <span class="ph-num">05</span>
+            <span class="ph-label" data-i18n-html="product5.poster">Arnés<br>de engranaje</span>
+            <span class="ph-vert">SALVAJES / DROP 01</span>
+            <span class="ph-stamp" data-i18n="product5.tag">ACCESORIO</span>
+          </div>
+          <div class="look-meta">
+            <div>
+              <p class="look-kicker" data-i18n="product5.kicker">Pieza única · a medida</p>
+              <h3 data-i18n="product5.name">Arnés de Engranaje</h3>
+              <p class="look-desc" data-i18n="product5.desc">Charol · engranaje metálico · ajuste a medida</p>
+            </div>
+            <a class="look-cta" href="#contact" data-contact="instagram" data-i18n="drop.cta">Consultar</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="drop-note" data-reveal="">
+        <span data-i18n="drop.note1">Cada pieza se hace por encargo.</span>
+        <span data-i18n="drop.note2">Fotos reales: una a una.</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="lookbook" id="lookbook" aria-labelledby="lookbook-title">
+    <div class="wrap">
+      <div class="section-head" data-reveal="">
+        <div>
+          <p class="eyebrow" data-i18n="lookbook.eyebrow">Lookbook 01</p>
+          <h2 id="lookbook-title"><span data-i18n="lookbook.title1">EN LA</span><em data-i18n="lookbook.title2">CALLE.</em></h2>
+        </div>
+        <p class="section-side"><strong data-i18n="lookbook.sideTitle">Piezas reales.</strong><span data-i18n="lookbook.sideText">Fotos de la colección, sin IA. Algunas ya están en Drop 01; otras se están cosiendo.</span></p>
+      </div>
+      <div class="lookbook-grid">
+        <figure class="lookbook-item" data-reveal="">
+          <div class="lookbook-img"><img src="assets/images/lookbook-01-pistolera-back.jpg" alt="Vestido Pistolera rojo con espalda de malla, visto por detrás" width="1024" height="1280" loading="lazy" data-i18n-alt="lookbook.a1"></div>
+          <figcaption><b>01</b><span data-i18n="lookbook.c1">Vestido Pistolera — espalda</span></figcaption>
+        </figure>
+        <figure class="lookbook-item" data-reveal="">
+          <div class="lookbook-img"><img src="assets/images/lookbook-02-vestido-barrio.jpg" alt="Vestido de Barrio estampado en blanco y negro" width="960" height="1280" loading="lazy" data-i18n-alt="lookbook.a2"></div>
+          <figcaption><b>02</b><span data-i18n="lookbook.c2">Vestido de Barrio — frontal</span></figcaption>
+        </figure>
+        <figure class="lookbook-item" data-reveal="">
+          <div class="lookbook-img"><img src="assets/images/lookbook-03-vestido-barrio-bolso.jpg" alt="Vestido de Barrio con bolso acolchado de charol" width="960" height="1280" loading="lazy" data-i18n-alt="lookbook.a3"></div>
+          <figcaption><b>03</b><span data-i18n="lookbook.c3">Vestido de Barrio + bolso acolchado</span></figcaption>
+        </figure>
+        <figure class="lookbook-item" data-reveal="">
+          <div class="lookbook-img"><img src="assets/images/lookbook-04-arnes-engranaje.jpg" alt="Arnés de Engranaje de cuero con engranaje metálico, visto por detrás" width="960" height="1280" loading="lazy" data-i18n-alt="lookbook.a4"></div>
+          <figcaption><b>04</b><span data-i18n="lookbook.c4">Arnés de Engranaje — espalda</span></figcaption>
+        </figure>
+        <figure class="lookbook-item" data-reveal="">
+          <div class="lookbook-img"><img src="assets/images/lookbook-05-arnes-rosas.jpg" alt="Arnés de Rosas con calaveras y rosas, llevado por un modelo" width="960" height="1280" loading="lazy" data-i18n-alt="lookbook.a5"></div>
+          <figcaption><b>05</b><span data-i18n="lookbook.c5">Arnés de Rosas — en uso</span></figcaption>
+        </figure>
+        <figure class="lookbook-item" data-reveal="">
+          <div class="lookbook-img"><img src="assets/images/lookbook-06-charol-animal.jpg" alt="Conjunto de charol negro y animal print, sobre modelo" width="960" height="1280" loading="lazy" data-i18n-alt="lookbook.a6"></div>
+          <figcaption><b>06</b><span data-i18n="lookbook.c6">Charol + animal print</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="process" id="process" aria-labelledby="process-title"> id="process" aria-labelledby="process-title">
+    <div class="wrap process-grid">
+      <div class="poster process-poster" role="img" aria-label="El taller de costura — foto pendiente" data-i18n-aria-label="process.alt" data-reveal="">
+        <span class="ph-num">SC</span>
+        <span class="ph-label" data-i18n-html="process.poster">Taller<br>abierto</span>
+        <span class="ph-vert">SALVAJES KOSTURAS / 2026</span>
+        <span class="ph-stamp" data-i18n="process.stamp">A MANO</span>
+      </div>
+      <div class="process-copy" data-reveal="">
+        <p class="eyebrow" data-i18n="process.eyebrow">Cómo se hace</p>
+        <h2 id="process-title"><span data-i18n="process.title1">DE LA IDEA</span><em data-i18n="process.title2">A LA CALLE.</em></h2>
+        <p data-i18n="process.p">No hay una colección cerrada. Hay una conversación, un cuerpo, una tela y una máquina de coser. El resto es tiempo y ganas.</p>
+        <div class="steps">
+          <div class="step"><b>01</b><h3 data-i18n="process.step1t">Hablamos</h3><p data-i18n="process.step1p">Idea, cuerpo, medidas. Sin prisa.</p></div>
+          <div class="step"><b>02</b><h3 data-i18n="process.step2t">Cortamos</h3><p data-i18n="process.step2p">Patrón y tela. Mejor si ya existía.</p></div>
+          <div class="step"><b>03</b><h3 data-i18n="process.step3t">Cosemos</h3><p data-i18n="process.step3p">Prueba, ajuste y acabado a mano.</p></div>
+          <div class="step"><b>04</b><h3 data-i18n="process.step4t">Salimos</h3><p data-i18n="process.step4p">Una pieza única. Tuya.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="custom" id="custom" aria-labelledby="custom-title">
+    <div class="wrap custom-inner" data-reveal="">
+      <p class="eyebrow" data-i18n="custom.eyebrow">A medida</p>
+      <h2 id="custom-title"><span data-i18n="custom.title1">¿NO VES</span><em data-i18n="custom.title2">TU PIEZA?</em></h2>
+      <p data-i18n="custom.p">Cuéntanos qué quieres, para qué cuerpo y cuándo lo necesitas. Trabajamos por encargo y en series muy pequeñas. Si lo puedes imaginar, lo podemos intentar coser.</p>
+      <a class="btn" href="#contact" data-contact="whatsapp" data-i18n="custom.cta">Hablemos de tu pieza</a>
+      <p class="custom-note" data-i18n="custom.note">Encargos abiertos · plazas limitadas</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="contact-top" data-reveal="">
+        <div>
+          <p class="eyebrow" data-i18n="contact.eyebrow">Contacto</p>
+          <h2 id="contact-title"><span data-i18n="contact.title1">HABLEMOS</span><em data-i18n="contact.title2">.</em></h2>
+        </div>
+        <p class="contact-side" data-i18n="contact.side">Sin carrito. Sin formularios. Sin prisa.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-copy" data-reveal="">
+          <p data-i18n="contact.p">Escríbenos por Instagram o WhatsApp. Dinos qué pieza te interesa, para qué ocasión y qué tallas necesitas. Te respondemos cuando estamos en el taller.</p>
+        </div>
+        <div class="contact-links" data-reveal="">
+          <a class="contact-link" href="#contact" data-contact="instagram">
+            <span data-i18n="contact.instagram">Instagram</span>
+            <small data-i18n="contact.igNote">DM abierto</small>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="contact-link" href="#contact" data-contact="whatsapp">
+            <span data-i18n="contact.whatsapp">WhatsApp</span>
+            <small data-i18n="contact.waNote">Escríbenos</small>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-logo"><img src="assets/images/logo-emblem.png" alt="Salvajes Kosturas" width="536" height="409" loading="lazy"></div>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="brand-stamp brand-stamp--emblem" aria-hidden="true"><img src="assets/images/logo-skull.png" alt=""></span>
+        <div><strong>SALVAJES KOSTURAS</strong><small data-i18n="footer.tag">Ropa punk y alternativa cosida a mano. Ediciones pequeñas.</small></div>
+      </div>
+      <nav class="footer-nav" aria-label="Pie de página" data-i18n-aria-label="footer.navAria">
+        <a href="#drop" data-i18n="nav.drop">Drop 01</a>
+      <a href="#lookbook" data-i18n="nav.lookbook">Lookbook</a>
+        <a href="#manifest" data-i18n="nav.manifest">Manifiesto</a>
+        <a href="#custom" data-i18n="nav.custom">A medida</a>
+        <a href="#contact" data-i18n="nav.contact">Contacto</a>
+      </nav>
+      <div class="footer-lang" role="group" aria-label="Idioma" data-i18n-aria-label="lang.label">
+        
+        
+        
+      <button type="button" data-lang="es" aria-pressed="true" class="is-active">ES</button><button type="button" data-lang="ca" aria-pressed="false" class="">CA</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="footer.legal">© 2026 Salvajes Kosturas</span>
+      <span data-i18n="footer.credit">Hecho a mano, sin permiso.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-menu" id="mobile-menu" data-open="false" inert="">
+  <div class="wrap">
+    <div class="mobile-menu-head">
+      <a class="brand" href="#top" aria-label="Salvajes Kosturas — inicio" data-i18n-aria-label="brand.aria">
+        <span class="brand-stamp brand-stamp--emblem" aria-hidden="true"><img src="assets/images/logo-skull.png" alt=""></span>
+        <span class="wordmark">SALVAJES <em>KOSTURAS</em></span>
+      </a>
+      <button class="menu-close" type="button" aria-label="Cerrar menú" data-i18n-aria-label="menu.close">×</button>
+    </div>
+    <nav aria-label="Navegación móvil" data-i18n-aria-label="nav.mobileAria">
+      <a href="#drop" data-i18n="nav.drop">Drop 01</a>
+      <a href="#lookbook" data-i18n="nav.lookbook">Lookbook</a>
+      <a href="#manifest" data-i18n="nav.manifest">Manifiesto</a>
+      <a href="#custom" data-i18n="nav.custom">A medida</a>
+      <a href="#contact" data-i18n="nav.contact">Contacto</a>
+    </nav>
+    <div class="mobile-menu-bottom">
+      <div class="mobile-lang" role="group" aria-label="Idioma" data-i18n-aria-label="lang.label">
+        
+        
+        
+      <button type="button" data-lang="es" aria-pressed="true" class="is-active">ES</button><button type="button" data-lang="ca" aria-pressed="false" class="">CA</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+      <a class="btn" href="#contact" data-contact="whatsapp" data-i18n="nav.cta">Encargar</a>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(() => {
+  "use strict";
+
+  // Заполнить перед публикацией: instagram — ник без @, whatsapp — цифры с кодом страны.
+  const CONTACT = {
+    instagram: "",
+    whatsapp: ""
+  };
+
+  const T = {
+    ca: {
+      "meta.title": "Salvajes Kosturas — Roba punk i alternativa cosida a mà",
+      "meta.description": "Roba punk i alternativa feta a mà. Peces úniques, pistoleres i encàrrecs a mida.",
+      "a11y.skip": "Salta al contingut",
+      "brand.aria": "Salvajes Kosturas — inici",
+      "brand.tag": "Costura independent · Edicions petites",
+      "nav.aria": "Principal",
+      "nav.mobileAria": "Navegació mòbil",
+      "nav.drop": "Drop 01",
+      "nav.lookbook": "Lookbook",
+      "nav.manifest": "Manifest",
+      "nav.custom": "A mida",
+      "nav.contact": "Contacte",
+      "lookbook.eyebrow": "Lookbook 01",
+      "lookbook.title1": "AL",
+      "lookbook.title2": "CARRER.",
+      "lookbook.sideTitle": "Peces reals.",
+      "lookbook.sideText": "Fotos de la col·lecció, sense IA. Algunes ja són al Drop 01; d'altres s'estan cosint.",
+      "lookbook.c1": "Vestit Pistolera — esquena",
+      "lookbook.c2": "Vestit de Barri — frontal",
+      "lookbook.c3": "Vestit de Barri + bossa encoixinada",
+      "lookbook.c4": "Arnés d'Engranatge — esquena",
+      "lookbook.c5": "Arnés de Roses — en ús",
+      "lookbook.c6": "Xarol + animal print",
+      "lookbook.a1": "Vestit Pistolera vermell amb esquena de malla, vist per darrere",
+      "lookbook.a2": "Vestit de Barri estampat en blanc i negre",
+      "lookbook.a3": "Vestit de Barri amb bossa encoixinada de xarol",
+      "lookbook.a4": "Arnés d'Engranatge de cuir amb engranatge metàl·lic, vist per darrere",
+      "lookbook.a5": "Arnés de Roses amb calaveres i roses, portat per un model",
+      "lookbook.a6": "Conjunt de xarol negre i animal print, sobre model",
+      "nav.cta": "Encarregar",
+      "lang.label": "Idioma",
+      "menu.label": "Menú",
+      "menu.close": "Tancar menú",
+      "hero.eyebrow": "Costura independent · edicions petites",
+      "hero.line1": "NO",
+      "hero.line2": "DEMANEM",
+      "hero.line3": "PERMÍS.",
+      "hero.lead": "Pistoleres, cotilles i sastreria de barri. Cosit a mà, en edicions petites, per a cossos que no caben en una talla.",
+      "hero.cta1": "Veure el drop",
+      "hero.cta2": "Encarregar una peça",
+      "hero.note": "Fet a mà. Sense dues iguals.",
+      "hero.note2": "Edició limitada.",
+      "hero.alt": "Pòster de la col·lecció: pistoleres i costura independent",
+      "hero.imgAlt": "Model amb vestit llarg de ratlles vermelles i negres, mitges de punt i botes de combat",
+      "hero.tape": "DROP 01 / 2026",
+      "hero.posterLabel": "Pistoleres<br>i companyia",
+      "hero.vertical": "SALVAJES KOSTURAS · FET A MÀ",
+      "hero.stamp": "FET A MÀ",
+      "hero.foot1": "Roba punk i alternativa · edicions petites",
+      "hero.foot2": "Fet a mà / sense temporades",
+      "ticker.1": "SALVAJES KOSTURAS",
+      "ticker.2": "FET A MÀ",
+      "ticker.3": "PECES ÚNIQUES",
+      "ticker.4": "SENSE TEMPORADES",
+      "manifest.eyebrow": "Manifest",
+      "manifest.title1": "NO FEM TEMPORADES.",
+      "manifest.title2": "FEM PECES.",
+      "manifest.p": "Cada peça comença amb una conversa i acaba al carrer. Sense pressa, sense estoc, sense dues iguals. La roba no és una temporada: és una forma de dir que ets aquí.",
+      "manifest.p1": "Una peça, una persona.",
+      "manifest.p2": "Tela que ja existia.",
+      "manifest.p3": "Costures a la vista.",
+      "manifest.sign": "SALVAJES KOSTURAS / 2026",
+      "drop.eyebrow": "Drop 01",
+      "drop.title1": "PISTOLERES",
+      "drop.title2": "& COMPANYIA",
+      "drop.sideTitle": "Cinc peces.",
+      "drop.sideText": "Cap repetida. Disponibilitat i preu per DM.",
+      "drop.cta": "Consultar",
+      "drop.note1": "Cada peça es fa per encàrrec.",
+      "drop.note2": "Fotos reals: una a una.",
+      "product1.alt": "Vestit Pistolera — foto pendent",
+      "product1.imgAlt": "Vestit llarg de ratlles vermelles i negres amb mitges de punt i botes de combat",
+      "product1.poster": "Pistolera<br>look 01",
+      "product1.tag": "PEÇA ÚNICA",
+      "product1.kicker": "Peça única · a mida",
+      "product1.name": "Vestit Pistolera",
+      "product1.desc": "Punt de ratlles · botó · acabat a mà",
+      "product2.alt": "Cotilla de Guerra — foto pendent",
+      "product2.imgAlt": "Cotilla de xarol negre amb tirants amples i detalls metàl·lics, sobre un maniquí",
+      "product2.poster": "Cotilla<br>de guerra",
+      "product2.tag": "A MÀ",
+      "product2.kicker": "Estructura · ajust a mida",
+      "product2.name": "Cotilla de Guerra",
+      "product2.desc": "Xarol · cremalleres · ullets metàl·lics",
+      "product3.alt": "Vestit de Sivelles — foto real",
+      "product3.imgAlt": "Vestit negre de setí amb sivelles daurades, sobre un maniquí",
+      "product3.poster": "Vestit<br>de sivelles",
+      "product3.tag": "A MÀ",
+      "product3.kicker": "Setí · sivelles · tall creuat",
+      "product3.name": "Vestit de Sivelles",
+      "product3.desc": "Setí · sivelles metàl·liques · folre",
+      "product4.alt": "Arnés de Roses — foto real",
+      "product4.imgAlt": "Arnés de tela negra amb roses vermelles i calaveres, sobre un maniquí",
+      "product4.poster": "Arnés<br>de roses",
+      "product4.tag": "A MÀ",
+      "product4.kicker": "Roses i calaveres · cremalleres",
+      "product4.name": "Arnés de Roses",
+      "product4.desc": "Tela · cremalleres · botons de pressió",
+      "product5.alt": "Arnés d'Engranatge — foto real",
+      "product5.imgAlt": "Arnés de xarol negre amb un engranatge metàl·lic a l'esquena, sobre un maniquí",
+      "product5.poster": "Arnés<br>d'engranatge",
+      "product5.tag": "ACCESORI",
+      "product5.kicker": "Peça única · a mida",
+      "product5.name": "Arnés d'Engranatge",
+      "product5.desc": "Xarol · engranatge metàl·lic · ajust a mida",
+      "process.alt": "El taller de costura — foto pendent",
+      "process.poster": "Taller<br>obert",
+      "process.stamp": "A MÀ",
+      "process.eyebrow": "Com es fa",
+      "process.title1": "DE LA IDEA",
+      "process.title2": "A LA CALLE.",
+      "process.p": "No hi ha una col·lecció tancada. Hi ha una conversa, un cos, una tela i una màquina de cosir. La resta és temps i ganes.",
+      "process.step1t": "Parlem",
+      "process.step1p": "Idea, cos, mesures. Sense pressa.",
+      "process.step2t": "Tallam",
+      "process.step2p": "Patró i tela. Millor si ja existia.",
+      "process.step3t": "Cosim",
+      "process.step3p": "Prova, ajust i acabat a mà.",
+      "process.step4t": "Sortim",
+      "process.step4p": "Una peça única. Teva.",
+      "custom.eyebrow": "A mida",
+      "custom.title1": "NO HI HA",
+      "custom.title2": "LA TEVA PEÇA?",
+      "custom.p": "Explica'ns què vols, per a quin cos i quan ho necessites. Treballem per encàrrec i en sèries molt petites. Si ho pots imaginar, ho podem provar de cosir.",
+      "custom.cta": "Parlem de la teva peça",
+      "custom.note": "Encàrrecs oberts · places limitades",
+      "contact.eyebrow": "Contacte",
+      "contact.title1": "PARLEM",
+      "contact.title2": ".",
+      "contact.side": "Sense carretó. Sense formularis. Sense pressa.",
+      "contact.p": "Escriu-nos per Instagram o WhatsApp. Digue'ns quina peça t'interessa, per a quina ocasió i quines mides necessites. Et responem quan som al taller.",
+      "contact.instagram": "Instagram",
+      "contact.igNote": "DM obert",
+      "contact.whatsapp": "WhatsApp",
+      "contact.waNote": "Escriu-nos",
+      "contact.pending": "Contacte pendent de configurar.",
+      "contact.waText": "Hola! Escric des del web de Salvajes Kosturas. M'interessa una peça.",
+      "footer.navAria": "Peu de pàgina",
+      "footer.tag": "Roba punk i alternativa cosida a mà. Edicions petites.",
+      "footer.legal": "© 2026 Salvajes Kosturas",
+      "footer.credit": "Fet a mà, sense permís."
+    },
+    es: {
+      "meta.title": "Salvajes Kosturas — Ropa punk y alternativa cosida a mano",
+      "meta.description": "Ropa punk y alternativa hecha a mano. Piezas únicas, pistoleras y encargos a medida.",
+      "a11y.skip": "Salta al contenido",
+      "brand.aria": "Salvajes Kosturas — inicio",
+      "brand.tag": "Costura independiente · Ediciones pequeñas",
+      "nav.aria": "Principal",
+      "nav.mobileAria": "Navegación móvil",
+      "nav.drop": "Drop 01",
+      "nav.lookbook": "Lookbook",
+      "nav.manifest": "Manifiesto",
+      "nav.custom": "A medida",
+      "nav.contact": "Contacto",
+      "lookbook.eyebrow": "Lookbook 01",
+      "lookbook.title1": "EN LA",
+      "lookbook.title2": "CALLE.",
+      "lookbook.sideTitle": "Piezas reales.",
+      "lookbook.sideText": "Fotos de la colección, sin IA. Algunas ya están en Drop 01; otras se están cosiendo.",
+      "lookbook.c1": "Vestido Pistolera — espalda",
+      "lookbook.c2": "Vestido de Barrio — frontal",
+      "lookbook.c3": "Vestido de Barrio + bolso acolchado",
+      "lookbook.c4": "Arnés de Engranaje — espalda",
+      "lookbook.c5": "Arnés de Rosas — en uso",
+      "lookbook.c6": "Charol + animal print",
+      "lookbook.a1": "Vestido Pistolera rojo con espalda de malla, visto por detrás",
+      "lookbook.a2": "Vestido de Barrio estampado en blanco y negro",
+      "lookbook.a3": "Vestido de Barrio con bolso acolchado de charol",
+      "lookbook.a4": "Arnés de Engranaje de cuero con engranaje metálico, visto por detrás",
+      "lookbook.a5": "Arnés de Rosas con calaveras y rosas, llevado por un modelo",
+      "lookbook.a6": "Conjunto de charol negro y animal print, sobre modelo",
+      "nav.cta": "Encargar",
+      "lang.label": "Idioma",
+      "menu.label": "Menú",
+      "menu.close": "Cerrar menú",
+      "hero.eyebrow": "Costura independiente · ediciones pequeñas",
+      "hero.line1": "NO",
+      "hero.line2": "PEDIMOS",
+      "hero.line3": "PERMISO.",
+      "hero.lead": "Pistoleras, corsés y sastrería de barrio. Cosido a mano, en ediciones pequeñas, para cuerpos que no caben en una talla.",
+      "hero.cta1": "Ver el drop",
+      "hero.cta2": "Encargar una pieza",
+      "hero.note": "Hecho a mano. Sin dos iguales.",
+      "hero.note2": "Edición limitada.",
+      "hero.alt": "Póster de la colección: pistoleras y costura independiente",
+      "hero.imgAlt": "Modelo con vestido largo de rayas rojas y negras, medias de encaje negro y botas de combate",
+      "hero.tape": "DROP 01 / 2026",
+      "hero.posterLabel": "Pistoleras<br>y compañía",
+      "hero.vertical": "SALVAJES KOSTURAS · HECHO A MANO",
+      "hero.stamp": "HECHO A MANO",
+      "hero.foot1": "Ropa punk y alternativa · ediciones pequeñas",
+      "hero.foot2": "Hecho a mano / sin temporadas",
+      "ticker.1": "SALVAJES KOSTURAS",
+      "ticker.2": "HECHO A MANO",
+      "ticker.3": "PIEZAS ÚNICAS",
+      "ticker.4": "SIN TEMPORADAS",
+      "manifest.eyebrow": "Manifiesto",
+      "manifest.title1": "NO HACEMOS TEMPORADAS.",
+      "manifest.title2": "HACEMOS PIEZAS.",
+      "manifest.p": "Cada pieza empieza con una conversación y termina en la calle. Sin prisa, sin stock, sin dos iguales. La ropa no es una temporada: es una forma de decir que estás aquí.",
+      "manifest.p1": "Una pieza, una persona.",
+      "manifest.p2": "Tela que ya existía.",
+      "manifest.p3": "Costuras a la vista.",
+      "manifest.sign": "SALVAJES KOSTURAS / 2026",
+      "drop.eyebrow": "Drop 01",
+      "drop.title1": "PISTOLERAS",
+      "drop.title2": "& COMPAÑÍA",
+      "drop.sideTitle": "Cinco piezas.",
+      "drop.sideText": "Ninguna repetida. Disponibilidad y precio por DM.",
+      "drop.cta": "Consultar",
+      "drop.note1": "Cada pieza se hace por encargo.",
+      "drop.note2": "Fotos reales: una a una.",
+      "product1.alt": "Vestido Pistolera — foto pendiente",
+      "product1.imgAlt": "Vestido largo de rayas rojas y negras con medias de encaje y botas de combate",
+      "product1.poster": "Pistolera<br>look 01",
+      "product1.tag": "PIEZA ÚNICA",
+      "product1.kicker": "Pieza única · a medida",
+      "product1.name": "Vestido Pistolera",
+      "product1.desc": "Punto de rayas · botón · acabado a mano",
+      "product2.alt": "Corsé de Guerra — foto pendiente",
+      "product2.imgAlt": "Corsé de charol negro con tirantes anchos y detalles metálicos, sobre un maniquí",
+      "product2.poster": "Corsé<br>de guerra",
+      "product2.tag": "A MANO",
+      "product2.kicker": "Estructura · ajuste a medida",
+      "product2.name": "Corsé de Guerra",
+      "product2.desc": "Charol · cremalleras · ojales metálicos",
+      "product3.alt": "Vestido de Hebillas — foto real",
+      "product3.imgAlt": "Vestido negro de satén con hebillas doradas, sobre un maniquí",
+      "product3.poster": "Vestido<br>de hebillas",
+      "product3.tag": "A MANO",
+      "product3.kicker": "Satén · hebillas · corte cruzado",
+      "product3.name": "Vestido de Hebillas",
+      "product3.desc": "Satén · hebillas metálicas · forro",
+      "product4.alt": "Arnés de Rosas — foto real",
+      "product4.imgAlt": "Arnés de tela negra con rosas rojas y calaveras, sobre un maniquí",
+      "product4.poster": "Arnés<br>de rosas",
+      "product4.tag": "A MANO",
+      "product4.kicker": "Rosas y calaveras · cremalleras",
+      "product4.name": "Arnés de Rosas",
+      "product4.desc": "Tela · cremalleras · botones a presión",
+      "product5.alt": "Arnés de Engranaje — foto real",
+      "product5.imgAlt": "Arnés de charol negro con un engranaje metálico en la espalda, sobre un maniquí",
+      "product5.poster": "Arnés<br>de engranaje",
+      "product5.tag": "ACCESORIO",
+      "product5.kicker": "Pieza única · a medida",
+      "product5.name": "Arnés de Engranaje",
+      "product5.desc": "Charol · engranaje metálico · ajuste a medida",
+      "process.alt": "El taller de costura — foto pendiente",
+      "process.poster": "Taller<br>abierto",
+      "process.stamp": "A MANO",
+      "process.eyebrow": "Cómo se hace",
+      "process.title1": "DE LA IDEA",
+      "process.title2": "A LA CALLE.",
+      "process.p": "No hay una colección cerrada. Hay una conversación, un cuerpo, una tela y una máquina de coser. El resto es tiempo y ganas.",
+      "process.step1t": "Hablamos",
+      "process.step1p": "Idea, cuerpo, medidas. Sin prisa.",
+      "process.step2t": "Cortamos",
+      "process.step2p": "Patrón y tela. Mejor si ya existía.",
+      "process.step3t": "Cosemos",
+      "process.step3p": "Prueba, ajuste y acabado a mano.",
+      "process.step4t": "Salimos",
+      "process.step4p": "Una pieza única. Tuya.",
+      "custom.eyebrow": "A medida",
+      "custom.title1": "¿NO VES",
+      "custom.title2": "TU PIEZA?",
+      "custom.p": "Cuéntanos qué quieres, para qué cuerpo y cuándo lo necesitas. Trabajamos por encargo y en series muy pequeñas. Si lo puedes imaginar, lo podemos intentar coser.",
+      "custom.cta": "Hablemos de tu pieza",
+      "custom.note": "Encargos abiertos · plazas limitadas",
+      "contact.eyebrow": "Contacto",
+      "contact.title1": "HABLEMOS",
+      "contact.title2": ".",
+      "contact.side": "Sin carrito. Sin formularios. Sin prisa.",
+      "contact.p": "Escríbenos por Instagram o WhatsApp. Dinos qué pieza te interesa, para qué ocasión y qué tallas necesitas. Te respondemos cuando estamos en el taller.",
+      "contact.instagram": "Instagram",
+      "contact.igNote": "DM abierto",
+      "contact.whatsapp": "WhatsApp",
+      "contact.waNote": "Escríbenos",
+      "contact.pending": "Contacto pendiente de configurar.",
+      "contact.waText": "¡Hola! Escribo desde la web de Salvajes Kosturas. Me interesa una pieza.",
+      "footer.navAria": "Pie de página",
+      "footer.tag": "Ropa punk y alternativa cosida a mano. Ediciones pequeñas.",
+      "footer.legal": "© 2026 Salvajes Kosturas",
+      "footer.credit": "Hecho a mano, sin permiso."
+    },
+    en: {
+      "meta.title": "Salvajes Kosturas — Hand-sewn punk and alternative clothing",
+      "meta.description": "Hand-sewn punk and alternative clothing. One-off pieces, pistolera dresses and made-to-order commissions.",
+      "a11y.skip": "Skip to content",
+      "brand.aria": "Salvajes Kosturas — home",
+      "brand.tag": "Independent sewing · Small editions",
+      "nav.aria": "Main",
+      "nav.mobileAria": "Mobile navigation",
+      "nav.drop": "Drop 01",
+      "nav.lookbook": "Lookbook",
+      "nav.manifest": "Manifesto",
+      "nav.custom": "Made to order",
+      "nav.contact": "Contact",
+      "lookbook.eyebrow": "Lookbook 01",
+      "lookbook.title1": "ON THE",
+      "lookbook.title2": "STREET.",
+      "lookbook.sideTitle": "Real pieces.",
+      "lookbook.sideText": "Collection photos, no AI. Some pieces are already in Drop 01; others are being sewn.",
+      "lookbook.c1": "Pistolera Dress — back",
+      "lookbook.c2": "Neighbourhood Dress — front",
+      "lookbook.c3": "Neighbourhood Dress + quilted bag",
+      "lookbook.c4": "Gear Harness — back",
+      "lookbook.c5": "Rose Harness — worn",
+      "lookbook.c6": "Patent + animal print",
+      "lookbook.a1": "Red Pistolera dress with mesh back, seen from behind",
+      "lookbook.a2": "Black-and-white print Neighbourhood Dress",
+      "lookbook.a3": "Neighbourhood Dress with quilted patent bag",
+      "lookbook.a4": "Leather Gear Harness with a metal chainring, seen from behind",
+      "lookbook.a5": "Rose Harness with skulls and roses, worn by a model",
+      "lookbook.a6": "Black patent and animal print outfit, on a model",
+      "nav.cta": "Order",
+      "lang.label": "Language",
+      "menu.label": "Menu",
+      "menu.close": "Close menu",
+      "hero.eyebrow": "Independent sewing · small editions",
+      "hero.line1": "NO",
+      "hero.line2": "PERMISSION",
+      "hero.line3": "NEEDED.",
+      "hero.lead": "Pistoleras, corsets and neighbourhood tailoring. Hand-sewn in small editions, for bodies that don't fit one size.",
+      "hero.cta1": "See the drop",
+      "hero.cta2": "Order a piece",
+      "hero.note": "Hand-sewn. No two alike.",
+      "hero.note2": "Limited edition.",
+      "hero.alt": "Collection poster: pistoleras and independent sewing",
+      "hero.imgAlt": "Model in a long red-and-black striped dress, black lace tights and combat boots",
+      "hero.tape": "DROP 01 / 2026",
+      "hero.posterLabel": "Pistoleras<br>& company",
+      "hero.vertical": "SALVAJES KOSTURAS · HAND-SEWN",
+      "hero.stamp": "HAND-SEWN",
+      "hero.foot1": "Punk and alternative clothing · small editions",
+      "hero.foot2": "Hand-sewn / no seasons",
+      "ticker.1": "SALVAJES KOSTURAS",
+      "ticker.2": "HAND-SEWN",
+      "ticker.3": "ONE-OFF PIECES",
+      "ticker.4": "NO SEASONS",
+      "manifest.eyebrow": "Manifesto",
+      "manifest.title1": "NO SEASONS.",
+      "manifest.title2": "JUST PIECES.",
+      "manifest.p": "Every piece starts with a conversation and ends up on the street. No rush, no stock, no two alike. Clothes are not a season: they are a way of saying you are here.",
+      "manifest.p1": "One piece, one person.",
+      "manifest.p2": "Fabric that already existed.",
+      "manifest.p3": "Seams on show.",
+      "manifest.sign": "SALVAJES KOSTURAS / 2026",
+      "drop.eyebrow": "Drop 01",
+      "drop.title1": "PISTOLERAS",
+      "drop.title2": "& COMPANY",
+      "drop.sideTitle": "Five pieces.",
+      "drop.sideText": "None repeated. Availability and price by DM.",
+      "drop.cta": "Enquire",
+      "drop.note1": "Every piece is made to order.",
+      "drop.note2": "Real photos: one by one.",
+      "product1.alt": "Pistolera Dress — photo pending",
+      "product1.imgAlt": "Long red-and-black striped dress with black lace tights and combat boots",
+      "product1.poster": "Pistolera<br>look 01",
+      "product1.tag": "ONE OF ONE",
+      "product1.kicker": "One of one · made to measure",
+      "product1.name": "Pistolera Dress",
+      "product1.desc": "Striped knit · button · hand finish",
+      "product2.alt": "War Corset — photo pending",
+      "product2.imgAlt": "Black patent leather corset with wide straps and metal details, on a dress form",
+      "product2.poster": "War<br>corset",
+      "product2.tag": "HANDMADE",
+      "product2.kicker": "Structure · made-to-measure fit",
+      "product2.name": "War Corset",
+      "product2.desc": "Patent leather · zips · metal eyelets",
+      "product3.alt": "Buckle Dress — real photo",
+      "product3.imgAlt": "Black satin dress with gold buckles, on a dress form",
+      "product3.poster": "Buckle<br>dress",
+      "product3.tag": "HANDMADE",
+      "product3.kicker": "Satin · buckles · wrap cut",
+      "product3.name": "Buckle Dress",
+      "product3.desc": "Satin · metal buckles · lining",
+      "product4.alt": "Rose Harness — real photo",
+      "product4.imgAlt": "Black fabric harness with red roses and skulls, on a dress form",
+      "product4.poster": "Rose<br>harness",
+      "product4.tag": "HANDMADE",
+      "product4.kicker": "Roses and skulls · zips",
+      "product4.name": "Rose Harness",
+      "product4.desc": "Fabric · zips · snap buttons",
+      "product5.alt": "Gear Harness — real photo",
+      "product5.imgAlt": "Black patent leather harness with a metal chainring on the back, on a dress form",
+      "product5.poster": "Gear<br>harness",
+      "product5.tag": "ACCESSORY",
+      "product5.kicker": "One of one · made to measure",
+      "product5.name": "Gear Harness",
+      "product5.desc": "Patent leather · metal chainring · made-to-measure fit",
+      "process.alt": "The sewing studio — photo pending",
+      "process.poster": "Open<br>studio",
+      "process.stamp": "BY HAND",
+      "process.eyebrow": "How it is made",
+      "process.title1": "FROM THE IDEA",
+      "process.title2": "TO THE STREET.",
+      "process.p": "There is no closed collection. There is a conversation, a body, a fabric and a sewing machine. The rest is time and wanting to.",
+      "process.step1t": "We talk",
+      "process.step1p": "Idea, body, measurements. No rush.",
+      "process.step2t": "We cut",
+      "process.step2p": "Pattern and fabric. Better if it already existed.",
+      "process.step3t": "We sew",
+      "process.step3p": "Fitting, adjustment, hand finish.",
+      "process.step4t": "We go out",
+      "process.step4p": "One piece. Yours.",
+      "custom.eyebrow": "Made to order",
+      "custom.title1": "DON'T SEE",
+      "custom.title2": "YOUR PIECE?",
+      "custom.p": "Tell us what you want, for which body and when you need it. We work to order and in very small runs. If you can imagine it, we can try to sew it.",
+      "custom.cta": "Let's talk about your piece",
+      "custom.note": "Commissions open · limited slots",
+      "contact.eyebrow": "Contact",
+      "contact.title1": "LET'S TALK",
+      "contact.title2": ".",
+      "contact.side": "No cart. No forms. No rush.",
+      "contact.p": "Write to us on Instagram or WhatsApp. Tell us which piece you are interested in, for what occasion and what sizes you need. We reply when we are in the studio.",
+      "contact.instagram": "Instagram",
+      "contact.igNote": "Open DM",
+      "contact.whatsapp": "WhatsApp",
+      "contact.waNote": "Write to us",
+      "contact.pending": "Contact details to be configured.",
+      "contact.waText": "Hi! I'm writing from the Salvajes Kosturas website. I'm interested in a piece.",
+      "footer.navAria": "Footer",
+      "footer.tag": "Hand-sewn punk and alternative clothing. Small editions.",
+      "footer.legal": "© 2026 Salvajes Kosturas",
+      "footer.credit": "Hand-sewn, no permission needed."
+    }
+  };
+
+  const toast = document.getElementById("toast");
+  let toastTimer;
+  let currentLang = "ca";
+  let menuOpen = false;
+
+  const menu = document.getElementById("mobile-menu");
+  const menuToggle = document.querySelector(".menu-toggle");
+  const menuClose = document.querySelector(".menu-close");
+
+  function t(key) {
+    return (T[currentLang] && T[currentLang][key]) || T.ca[key] || "";
+  }
+
+  function setLang(lang) {
+    if (!T[lang]) lang = "ca";
+    currentLang = lang;
+    document.documentElement.lang = lang;
+    document.title = t("meta.title");
+    const desc = document.querySelector('meta[name="description"]');
+    if (desc) desc.setAttribute("content", t("meta.description"));
+    const ogTitle = document.querySelector('meta[property="og:title"]');
+    const ogDesc = document.querySelector('meta[property="og:description"]');
+    if (ogTitle) ogTitle.setAttribute("content", t("meta.title"));
+    if (ogDesc) ogDesc.setAttribute("content", t("meta.description"));
+    document.querySelectorAll("[data-i18n]").forEach(el => {
+      el.textContent = t(el.getAttribute("data-i18n"));
+    });
+    document.querySelectorAll("[data-i18n-html]").forEach(el => {
+      el.innerHTML = t(el.getAttribute("data-i18n-html"));
+    });
+    document.querySelectorAll("[data-i18n-aria-label]").forEach(el => {
+      el.setAttribute("aria-label", t(el.getAttribute("data-i18n-aria-label")));
+    });
+    document.querySelectorAll("[data-i18n-alt]").forEach(el => {
+      el.setAttribute("alt", t(el.getAttribute("data-i18n-alt")));
+    });
+    document.querySelectorAll("[data-lang]").forEach(btn => {
+      const active = btn.getAttribute("data-lang") === lang;
+      btn.classList.toggle("is-active", active);
+      btn.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+    try { localStorage.setItem("salvajes-lang", lang); } catch (e) {}
+  }
+
+  function getSavedLang() {
+    try { return localStorage.getItem("salvajes-lang"); } catch (e) { return null; }
+  }
+
+  function setMenu(open) {
+    menuOpen = open;
+    if (!menu) return;
+    menu.dataset.open = open ? "true" : "false";
+    menu.inert = !open;
+    document.body.classList.toggle("menu-open", open);
+    if (menuToggle) {
+      menuToggle.setAttribute("aria-expanded", open ? "true" : "false");
+      menuToggle.setAttribute("aria-label", open ? t("menu.close") : t("menu.label"));
+    }
+    if (open && menuClose) menuClose.focus();
+  }
+
+  document.querySelectorAll("[data-lang]").forEach(btn => {
+    btn.addEventListener("click", () => setLang(btn.getAttribute("data-lang")));
+  });
+
+  if (menuToggle) {
+    menuToggle.addEventListener("click", () => setMenu(!menuOpen));
+  }
+  if (menuClose) {
+    menuClose.addEventListener("click", () => setMenu(false));
+  }
+  if (menu) {
+    menu.querySelectorAll("a[href^='#']").forEach(a => {
+      a.addEventListener("click", () => setMenu(false));
+    });
+  }
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape" && menuOpen) setMenu(false);
+  });
+
+  function showToast(message) {
+    if (!toast) return;
+    toast.textContent = message;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.remove("show"), 4200);
+  }
+
+  function contactUrl(type) {
+    const value = (CONTACT[type] || "").trim();
+    if (!value) return "";
+    if (type === "instagram") return "https://instagram.com/" + value.replace(/^@/, "");
+    if (type === "whatsapp") {
+      const digits = value.replace(/\D/g, "");
+      if (!digits) return "";
+      const msg = t("contact.waText");
+      return "https://wa.me/" + digits + (msg ? "?text=" + encodeURIComponent(msg) : "");
+    }
+    return "";
+  }
+
+  document.querySelectorAll("[data-contact]").forEach(el => {
+    el.addEventListener("click", e => {
+      const type = el.getAttribute("data-contact");
+      const url = contactUrl(type);
+      if (!url) {
+        e.preventDefault();
+        showToast(t("contact.pending"));
+        return;
+      }
+      e.preventDefault();
+      window.open(url, "_blank", "noopener");
+    });
+  });
+
+  const revealEls = document.querySelectorAll("[data-reveal]");
+  if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -7% 0px" });
+    revealEls.forEach(el => io.observe(el));
+  } else {
+    revealEls.forEach(el => el.classList.add("is-visible"));
+  }
+
+  const header = document.querySelector(".site-header");
+  function onScroll() {
+    if (header) header.classList.toggle("is-scrolled", window.scrollY > 12);
+  }
+  onScroll();
+  window.addEventListener("scroll", onScroll, { passive: true });
+
+  const saved = getSavedLang();
+  const browserLang = (navigator.language || "ca").toLowerCase();
+  const initial = saved || "es";
+  setLang(initial);
+})();
+</script>
+
+
+</body></html>
