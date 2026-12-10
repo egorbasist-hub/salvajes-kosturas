@@ -3,6 +3,9 @@
 Статический одностраничный сайт для бренда одежды **Salvajes Kosturas**.
 Стиль: панк / альтернативный streetwear, смелая типографика, «зиновый» лукбук.
 
+- Живой сайт: https://egorbasist-hub.github.io/salvajes-kosturas/
+- Репозиторий: https://github.com/egorbasist-hub/salvajes-kosturas
+
 ## Файлы
 
 - `index.html` — весь сайт: HTML + CSS + JS, без сборки и зависимостей.
