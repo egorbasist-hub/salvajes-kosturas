@@ -251,6 +251,10 @@
   .manifest-sign{
     margin-top:34px;font-family:var(--mono);font-size:.54rem;letter-spacing:.11em;text-transform:uppercase;color:#8F897D;
   }
+  .manifest-credo{
+    margin:30px 0 0;font-family:var(--display);font-size:clamp(1.5rem,2.6vw,2.4rem);line-height:1;
+    text-transform:uppercase;letter-spacing:.02em;color:var(--acid);
+  }
 
   /* Drop */
   .drop{padding:clamp(70px,10vw,130px) 0;background:var(--paper);position:relative}
@@ -633,10 +637,11 @@
         <p class="manifest-sign" data-i18n="manifest.sign">SALVAJES KOSTURAS / 2026</p>
       </div>
       <div class="manifest-copy" data-reveal="">
-        <p data-i18n="manifest.p">Cada pieza empieza con una conversación y termina en la calle. Sin prisa, sin stock, sin dos iguales. La ropa no es una temporada: es una forma de decir que estás aquí.</p>
+        <p data-i18n="manifest.p">Diseños underground entre telas y upcycling. Cada pieza es única y deja su propia huella: empieza con una conversación y termina en la calle. Sin prisa, sin stock, sin dos iguales.</p>
         <div class="point"><b>01</b><span data-i18n="manifest.p1">Una pieza, una persona.</span></div>
         <div class="point"><b>02</b><span data-i18n="manifest.p2">Tela que ya existía.</span></div>
         <div class="point"><b>03</b><span data-i18n="manifest.p3">Costuras a la vista.</span></div>
+        <p class="manifest-credo" data-i18n="manifest.credo">Krea · Reskata · Resiste</p>
       </div>
     </div>
   </section>
@@ -860,7 +865,7 @@
     <div class="footer-grid">
       <div class="footer-brand">
         <span class="brand-stamp brand-stamp--emblem" aria-hidden="true"><img src="assets/images/logo-skull.png" alt=""></span>
-        <div><strong>SALVAJES KOSTURAS</strong><small data-i18n="footer.tag">Ropa punk y alternativa cosida a mano. Ediciones pequeñas.</small></div>
+        <div><strong>SALVAJES KOSTURAS</strong><small data-i18n="footer.tag">Diseño underground y upcycling cosido a mano. Piezas únicas.</small></div>
       </div>
       <nav class="footer-nav" aria-label="Pie de página" data-i18n-aria-label="footer.navAria">
         <a href="#drop" data-i18n="nav.drop">Drop 01</a>
@@ -923,11 +928,11 @@
 
   const T = {
     ca: {
-      "meta.title": "Salvajes Kosturas — Roba punk i alternativa cosida a mà",
-      "meta.description": "Roba punk i alternativa feta a mà. Peces úniques, pistoleres i encàrrecs a mida.",
+      "meta.title": "Salvajes Kosturas — Disseny underground i upcycling cosit a mà",
+      "meta.description": "Disseny underground i upcycling cosit a mà. Peces úniques, pistoleres i encàrrecs a mida.",
       "a11y.skip": "Salta al contingut",
       "brand.aria": "Salvajes Kosturas — inici",
-      "brand.tag": "Costura independent · Edicions petites",
+      "brand.tag": "Underground · upcycling · edicions petites",
       "nav.aria": "Principal",
       "nav.mobileAria": "Navegació mòbil",
       "nav.drop": "Drop 01",
@@ -956,11 +961,11 @@
       "lang.label": "Idioma",
       "menu.label": "Menú",
       "menu.close": "Tancar menú",
-      "hero.eyebrow": "Costura independent · edicions petites",
-      "hero.line1": "NO",
-      "hero.line2": "DEMANEM",
-      "hero.line3": "PERMÍS.",
-      "hero.lead": "Pistoleres, cotilles i sastreria de barri. Cosit a mà, en edicions petites, per a cossos que no caben en una talla.",
+      "hero.eyebrow": "Disseny underground · upcycling · edicions petites",
+      "hero.line1": "KREA,",
+      "hero.line2": "RESKATA,",
+      "hero.line3": "RESISTE.",
+      "hero.lead": "Disseny underground entre teixits i upcycling. Cada peça és única i deixa la seva pròpia petjada: cosida a mà, per encàrrec, per a cossos que no caben en una talla.",
       "hero.cta1": "Veure el drop",
       "hero.cta2": "Encarregar una peça",
       "hero.note": "Fet a mà. Sense dues iguals.",
@@ -971,20 +976,22 @@
       "hero.posterLabel": "Pistoleres<br>i companyia",
       "hero.vertical": "SALVAJES KOSTURAS · FET A MÀ",
       "hero.stamp": "FET A MÀ",
-      "hero.foot1": "Roba punk i alternativa · edicions petites",
+      "hero.foot1": "Underground, teixits i upcycling · peces úniques",
       "hero.foot2": "Fet a mà / sense temporades",
       "ticker.1": "SALVAJES KOSTURAS",
       "ticker.2": "FET A MÀ",
       "ticker.3": "PECES ÚNIQUES",
       "ticker.4": "SENSE TEMPORADES",
+      "ticker.5": "KREA · RESKATA · RESISTE",
       "manifest.eyebrow": "Manifest",
       "manifest.title1": "NO FEM TEMPORADES.",
       "manifest.title2": "FEM PECES.",
-      "manifest.p": "Cada peça comença amb una conversa i acaba al carrer. Sense pressa, sense estoc, sense dues iguals. La roba no és una temporada: és una forma de dir que ets aquí.",
+      "manifest.p": "Disseny underground entre teixits i upcycling. Cada peça és única i deixa la seva pròpia petjada: comença amb una conversa i acaba al carrer. Sense pressa, sense estoc, sense dues peces iguals.",
       "manifest.p1": "Una peça, una persona.",
       "manifest.p2": "Tela que ja existia.",
       "manifest.p3": "Costures a la vista.",
       "manifest.sign": "SALVAJES KOSTURAS / 2026",
+      "manifest.credo": "Krea · Reskata · Resiste",
       "drop.eyebrow": "Drop 01",
       "drop.title1": "PISTOLERES",
       "drop.title2": "& COMPANYIA",
@@ -1061,16 +1068,16 @@
       "contact.pending": "Contacte pendent de configurar.",
       "contact.waText": "Hola! Escric des del web de Salvajes Kosturas. M'interessa una peça.",
       "footer.navAria": "Peu de pàgina",
-      "footer.tag": "Roba punk i alternativa cosida a mà. Edicions petites.",
+      "footer.tag": "Disseny underground i upcycling cosit a mà. Peces úniques.",
       "footer.legal": "© 2026 Salvajes Kosturas",
       "footer.credit": "Fet a mà, sense permís."
     },
     es: {
-      "meta.title": "Salvajes Kosturas — Ropa punk y alternativa cosida a mano",
-      "meta.description": "Ropa punk y alternativa hecha a mano. Piezas únicas, pistoleras y encargos a medida.",
+      "meta.title": "Salvajes Kosturas — Diseño underground y upcycling cosido a mano",
+      "meta.description": "Diseño underground y upcycling cosido a mano. Piezas únicas, pistoleras y encargos a medida.",
       "a11y.skip": "Salta al contenido",
       "brand.aria": "Salvajes Kosturas — inicio",
-      "brand.tag": "Costura independiente · Ediciones pequeñas",
+      "brand.tag": "Underground · upcycling · ediciones pequeñas",
       "nav.aria": "Principal",
       "nav.mobileAria": "Navegación móvil",
       "nav.drop": "Drop 01",
@@ -1099,11 +1106,11 @@
       "lang.label": "Idioma",
       "menu.label": "Menú",
       "menu.close": "Cerrar menú",
-      "hero.eyebrow": "Costura independiente · ediciones pequeñas",
-      "hero.line1": "NO",
-      "hero.line2": "PEDIMOS",
-      "hero.line3": "PERMISO.",
-      "hero.lead": "Pistoleras, corsés y sastrería de barrio. Cosido a mano, en ediciones pequeñas, para cuerpos que no caben en una talla.",
+      "hero.eyebrow": "Diseño underground · upcycling · ediciones pequeñas",
+      "hero.line1": "KREA,",
+      "hero.line2": "RESKATA,",
+      "hero.line3": "RESISTE.",
+      "hero.lead": "Diseños underground entre telas y upcycling. Cada prenda es única y deja su propia huella: cosida a mano, por encargo, para cuerpos que no caben en una talla.",
       "hero.cta1": "Ver el drop",
       "hero.cta2": "Encargar una pieza",
       "hero.note": "Hecho a mano. Sin dos iguales.",
@@ -1114,20 +1121,22 @@
       "hero.posterLabel": "Pistoleras<br>y compañía",
       "hero.vertical": "SALVAJES KOSTURAS · HECHO A MANO",
       "hero.stamp": "HECHO A MANO",
-      "hero.foot1": "Ropa punk y alternativa · ediciones pequeñas",
+      "hero.foot1": "Underground, telas y upcycling · piezas únicas",
       "hero.foot2": "Hecho a mano / sin temporadas",
       "ticker.1": "SALVAJES KOSTURAS",
       "ticker.2": "HECHO A MANO",
       "ticker.3": "PIEZAS ÚNICAS",
       "ticker.4": "SIN TEMPORADAS",
+      "ticker.5": "KREA · RESKATA · RESISTE",
       "manifest.eyebrow": "Manifiesto",
       "manifest.title1": "NO HACEMOS TEMPORADAS.",
       "manifest.title2": "HACEMOS PIEZAS.",
-      "manifest.p": "Cada pieza empieza con una conversación y termina en la calle. Sin prisa, sin stock, sin dos iguales. La ropa no es una temporada: es una forma de decir que estás aquí.",
+      "manifest.p": "Diseños underground entre telas y upcycling. Cada pieza es única y deja su propia huella: empieza con una conversación y termina en la calle. Sin prisa, sin stock, sin dos iguales.",
       "manifest.p1": "Una pieza, una persona.",
       "manifest.p2": "Tela que ya existía.",
       "manifest.p3": "Costuras a la vista.",
       "manifest.sign": "SALVAJES KOSTURAS / 2026",
+      "manifest.credo": "Krea · Reskata · Resiste",
       "drop.eyebrow": "Drop 01",
       "drop.title1": "PISTOLERAS",
       "drop.title2": "& COMPAÑÍA",
@@ -1204,16 +1213,16 @@
       "contact.pending": "Contacto pendiente de configurar.",
       "contact.waText": "¡Hola! Escribo desde la web de Salvajes Kosturas. Me interesa una pieza.",
       "footer.navAria": "Pie de página",
-      "footer.tag": "Ropa punk y alternativa cosida a mano. Ediciones pequeñas.",
+      "footer.tag": "Diseño underground y upcycling cosido a mano. Piezas únicas.",
       "footer.legal": "© 2026 Salvajes Kosturas",
       "footer.credit": "Hecho a mano, sin permiso."
     },
     en: {
-      "meta.title": "Salvajes Kosturas — Hand-sewn punk and alternative clothing",
-      "meta.description": "Hand-sewn punk and alternative clothing. One-off pieces, pistolera dresses and made-to-order commissions.",
+      "meta.title": "Salvajes Kosturas — Underground design and upcycling, hand-sewn",
+      "meta.description": "Underground design and upcycling, hand-sewn. One-off pieces, pistolera dresses and made-to-order commissions.",
       "a11y.skip": "Skip to content",
       "brand.aria": "Salvajes Kosturas — home",
-      "brand.tag": "Independent sewing · Small editions",
+      "brand.tag": "Underground · upcycling · small editions",
       "nav.aria": "Main",
       "nav.mobileAria": "Mobile navigation",
       "nav.drop": "Drop 01",
@@ -1242,11 +1251,11 @@
       "lang.label": "Language",
       "menu.label": "Menu",
       "menu.close": "Close menu",
-      "hero.eyebrow": "Independent sewing · small editions",
-      "hero.line1": "NO",
-      "hero.line2": "PERMISSION",
-      "hero.line3": "NEEDED.",
-      "hero.lead": "Pistoleras, corsets and neighbourhood tailoring. Hand-sewn in small editions, for bodies that don't fit one size.",
+      "hero.eyebrow": "Underground design · upcycling · small editions",
+      "hero.line1": "KREA,",
+      "hero.line2": "RESKATA,",
+      "hero.line3": "RESISTE.",
+      "hero.lead": "Underground design between fabrics and upcycling. Every piece is unique and leaves its own mark: hand-sewn, made to order, for bodies that don't fit one size.",
       "hero.cta1": "See the drop",
       "hero.cta2": "Order a piece",
       "hero.note": "Hand-sewn. No two alike.",
@@ -1257,20 +1266,22 @@
       "hero.posterLabel": "Pistoleras<br>& company",
       "hero.vertical": "SALVAJES KOSTURAS · HAND-SEWN",
       "hero.stamp": "HAND-SEWN",
-      "hero.foot1": "Punk and alternative clothing · small editions",
+      "hero.foot1": "Underground, fabric and upcycling · one-off pieces",
       "hero.foot2": "Hand-sewn / no seasons",
       "ticker.1": "SALVAJES KOSTURAS",
       "ticker.2": "HAND-SEWN",
       "ticker.3": "ONE-OFF PIECES",
       "ticker.4": "NO SEASONS",
+      "ticker.5": "KREA · RESKATA · RESISTE",
       "manifest.eyebrow": "Manifesto",
       "manifest.title1": "NO SEASONS.",
       "manifest.title2": "JUST PIECES.",
-      "manifest.p": "Every piece starts with a conversation and ends up on the street. No rush, no stock, no two alike. Clothes are not a season: they are a way of saying you are here.",
+      "manifest.p": "Underground design between fabrics and upcycling. Every piece is unique and leaves its own mark: it starts with a conversation and ends on the street. No rush, no stock, no duplicates.",
       "manifest.p1": "One piece, one person.",
       "manifest.p2": "Fabric that already existed.",
       "manifest.p3": "Seams on show.",
       "manifest.sign": "SALVAJES KOSTURAS / 2026",
+      "manifest.credo": "Krea · Reskata · Resiste",
       "drop.eyebrow": "Drop 01",
       "drop.title1": "PISTOLERAS",
       "drop.title2": "& COMPANY",
@@ -1347,7 +1358,7 @@
       "contact.pending": "Contact details to be configured.",
       "contact.waText": "Hi! I'm writing from the Salvajes Kosturas website. I'm interested in a piece.",
       "footer.navAria": "Footer",
-      "footer.tag": "Hand-sewn punk and alternative clothing. Small editions.",
+      "footer.tag": "Underground design and upcycling, hand-sewn. One-off pieces.",
       "footer.legal": "© 2026 Salvajes Kosturas",
       "footer.credit": "Hand-sewn, no permission needed."
     }
